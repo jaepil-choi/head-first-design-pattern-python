@@ -1,11 +1,11 @@
 class Duck:
-    def quack(self):
+    def quack(self): # 오리에 따라 달라짐. 
         print("Quack")
     
-    def swim(self):
+    def swim(self): # 오리에 따라 달라지지 않음. (constant)
         print("Swim")
     
-    def fly(self):
+    def fly(self): # 오리에 따라 달라짐. 
         print("Fly")
     
     def display(self):
